@@ -1,0 +1,16 @@
+# Ambiente virtual
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Variáveis de ambiente
+.env
+
+# Testes
+.pytest_cache/
+
+# Instância local
+instance/*
+!instance/.gitkeep
